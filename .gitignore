@@ -1,0 +1,9 @@
+/node_modules
+/dist
+/build
+/public/blog-embed.js
+/public/article-embed.js
+/public/blog-embed.js.map
+/public/article-embed.js.map
+/public/blog-embed.js.map.gz
+/public/article-embed.js.map.gz
